@@ -5,7 +5,7 @@ Port não oficial do Timeless & Classics Guns: Zero (TaCZ) para o Starling 0.9.2
 O TaCZ é um mod de armas realistas, com modelos 3D, animações, sons e recuo próprios de cada arma. Este port traz o pack padrão do original para o Starling, com os modelos, texturas, sons e animações sem nenhuma modificação. Ele vem dividido em 3 mods, porque cada .smod precisa ficar abaixo de 29 MB: TaCZ (principal), TaCZ Extra e TaCZ Extra 2, todos na 1.1.3.
 
 **Novo na 1.1.3**
-- Dragão do Ender e cristais do End: agora levam dano de todas as armas, inclusive da minigun
+- Dragão do Ender: agora leva dano de todas as armas, inclusive da minigun
 - Balas seguidas no mesmo alvo: agora todas contam, como no original. Espingardas e armas automáticas ficam bem mais fortes
 - Espingardas: cada tiro dá menos trabalho ao servidor, para reduzir a queda de TPS
 - Luneta com a tela preta: corrigidas a Mk5HD, a HAMR e a Vudu, e a troca de arma com a mira ligada
@@ -67,6 +67,7 @@ Atirar: usar. Mirar: segurar atacar (ou por toque, no menu). Recarregar: R. Insp
 Cada arma só aceita os acessórios que o pack original permite. Exemplo: a DB-4 Ursus não aceita mira, só munições especiais no encaixe do carregador, como o Balote para Escopeta.
 
 **Limitações e o que não foi portado**
+- Os cristais do End ainda não explodem com tiros: o cristal não é considerado uma entidade viva, como os mobs, e por enquanto o dano das balas não funciona nele
 - A Munição Incendiária ainda não põe fogo no alvo, e o Projétil Encamisado ainda não aumenta a perfuração
 - Na tela das mesas, ficaram de fora o filtro por pacote e o botão do endereço do pacote
 - A animação de terceira pessoa só existe nas armas que têm uma no pack; as outras usam a pose de duas mãos do original
