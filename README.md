@@ -1,8 +1,15 @@
-**TaCZ Port (ByKojito) 1.1.2**
+**TaCZ Port (ByKojito) 1.1.3**
 Port não oficial do Timeless & Classics Guns: Zero (TaCZ) para o Starling 0.9.2. A 1.1.0 foi a versão final; desde então, as atualizações são somente para correções.
 
 **Descrição**
-O TaCZ é um mod de armas realistas, com modelos 3D, animações, sons e recuo próprios de cada arma. Este port traz o pack padrão do original para o Starling, com os modelos, texturas, sons e animações sem nenhuma modificação. Ele vem dividido em 3 mods, porque cada .smod precisa ficar abaixo de 29 MB: TaCZ (principal), TaCZ Extra e TaCZ Extra 2, todos na 1.1.2.
+O TaCZ é um mod de armas realistas, com modelos 3D, animações, sons e recuo próprios de cada arma. Este port traz o pack padrão do original para o Starling, com os modelos, texturas, sons e animações sem nenhuma modificação. Ele vem dividido em 3 mods, porque cada .smod precisa ficar abaixo de 29 MB: TaCZ (principal), TaCZ Extra e TaCZ Extra 2, todos na 1.1.3.
+
+**Novo na 1.1.3**
+- Dragão do Ender e cristais do End: agora levam dano de todas as armas, inclusive da minigun
+- Balas seguidas no mesmo alvo: agora todas contam, como no original. Espingardas e armas automáticas ficam bem mais fortes
+- Espingardas: cada tiro dá menos trabalho ao servidor, para reduzir a queda de TPS
+- Luneta com a tela preta: corrigidas a Mk5HD, a HAMR e a Vudu, e a troca de arma com a mira ligada
+- Multiplayer: com jogadores em dimensões diferentes, as balas também ferem no Nether e no End
 
 **Novo na 1.1.2**
 - Montar acessórios (tecla Z): agora dá para mover os itens e colocar os acessórios na arma
@@ -71,10 +78,10 @@ Cada arma só aceita os acessórios que o pack original permite. Exemplo: a DB-4
 - Os comandos reload, overwrite e parte do config só avisam que não têm efeito neste port
 
 **Como instalar**
-1. Baixe TaCZ-PortBetaByKojito-1.1.2.zip na aba Releases e extraia em /storage/emulated/0/Starling/ (o zip já traz os 3 mods)
+1. Baixe TaCZ-PortBetaByKojito-1.1.3.zip na aba Releases e extraia em /storage/emulated/0/Starling/ (o zip já traz os 3 mods)
 2. Abra o Starling, vá em Opções > Mods, compile os 3 e ligue no mundo
 3. Se você tinha uma versão anterior, apague antes os .smod antigos do TaCZ em sunrise-native-mods
-Os extras precisam do TaCZ principal 1.1.2.
+Os extras precisam do TaCZ principal 1.1.3.
 
 **Créditos**
 - Mod original: Serene Wave Studio | Timeless Squad
