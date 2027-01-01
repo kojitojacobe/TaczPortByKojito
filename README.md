@@ -1,8 +1,13 @@
-**TaCZ Port (ByKojito) 1.1.3**
+**TaCZ Port (ByKojito) 1.1.4**
 Port não oficial do Timeless & Classics Guns: Zero (TaCZ) para o Starling 0.9.2. A 1.1.0 foi a versão final; desde então, as atualizações são somente para correções.
 
 **Descrição**
-O TaCZ é um mod de armas realistas, com modelos 3D, animações, sons e recuo próprios de cada arma. Este port traz o pack padrão do original para o Starling, com os modelos, texturas, sons e animações sem nenhuma modificação. Ele vem dividido em 3 mods, porque cada .smod precisa ficar abaixo de 29 MB: TaCZ (principal), TaCZ Extra e TaCZ Extra 2, todos na 1.1.3.
+O TaCZ é um mod de armas realistas, com modelos 3D, animações, sons e recuo próprios de cada arma. Este port traz o pack padrão do original para o Starling, com os modelos, texturas, sons e animações sem nenhuma modificação. Ele vem dividido em 3 mods, porque cada .smod precisa ficar abaixo de 29 MB: TaCZ (principal), TaCZ Extra e TaCZ Extra 2, todos na 1.1.4.
+
+**Novo na 1.1.4**
+- Cristais do End: agora explodem com tiros, foguetes e granadas
+- Mesas, alvo e estátua: não deixam mais um item duplicado ao serem quebrados no criativo
+- Andar e correr: as 70 armas agora têm as animações do original em primeira pessoa
 
 **Novo na 1.1.3**
 - Dragão do Ender: agora leva dano de todas as armas, inclusive da minigun
@@ -67,7 +72,7 @@ Atirar: usar. Mirar: segurar atacar (ou por toque, no menu). Recarregar: R. Insp
 Cada arma só aceita os acessórios que o pack original permite. Exemplo: a DB-4 Ursus não aceita mira, só munições especiais no encaixe do carregador, como o Balote para Escopeta.
 
 **Limitações e o que não foi portado**
-- Os cristais do End ainda não explodem com tiros: o cristal não é considerado uma entidade viva, como os mobs, e por enquanto o dano das balas não funciona nele
+- Diferente do original, dá para atirar correndo: a arma só sai da pose de corrida
 - A Munição Incendiária ainda não põe fogo no alvo, e o Projétil Encamisado ainda não aumenta a perfuração
 - Na tela das mesas, ficaram de fora o filtro por pacote e o botão do endereço do pacote
 - A animação de terceira pessoa só existe nas armas que têm uma no pack; as outras usam a pose de duas mãos do original
@@ -79,10 +84,10 @@ Cada arma só aceita os acessórios que o pack original permite. Exemplo: a DB-4
 - Os comandos reload, overwrite e parte do config só avisam que não têm efeito neste port
 
 **Como instalar**
-1. Baixe TaCZ-PortBetaByKojito-1.1.3.zip na aba Releases e extraia em /storage/emulated/0/Starling/ (o zip já traz os 3 mods)
+1. Baixe TaCZ-PortBetaByKojito-1.1.4.zip na aba Releases e extraia em /storage/emulated/0/Starling/ (o zip já traz os 3 mods)
 2. Abra o Starling, vá em Opções > Mods, compile os 3 e ligue no mundo
 3. Se você tinha uma versão anterior, apague antes os .smod antigos do TaCZ em sunrise-native-mods
-Os extras precisam do TaCZ principal 1.1.3.
+Os extras precisam do TaCZ principal 1.1.4.
 
 **Créditos**
 - Mod original: Serene Wave Studio | Timeless Squad
